@@ -1,0 +1,81 @@
+Description: Keep installed dependency metadata independent of the build sysroot
+ PIE consumers need CMake exports that find OpenSSL in their own sysroot.
+ Use imported OpenSSL targets and a relative configuration install path.
+ Remove unused build paths and use library flags in pkg-config metadata.
+Author: The Blueberry Pie OS Authors
+Forwarded: not-needed
+Last-Update: 2026-11-27
+---
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,3 +1,5 @@
++# Modified 2026-11-26: Keep dependency metadata portable (BSD-3-Clause licence).
++
+ #
+ # Libevent CMake project
+ #
+@@ -955,8 +957,7 @@
+ if (NOT EVENT__DISABLE_OPENSSL)
+     add_event_library(event_openssl
+         INNER_LIBRARIES event_core
+-        OUTER_INCLUDES ${OPENSSL_INCLUDE_DIR}
+-        LIBRARIES ${OPENSSL_LIBRARIES}
++        LIBRARIES OpenSSL::SSL OpenSSL::Crypto
+         SOURCES ${SRC_OPENSSL})
+ endif()
+
+@@ -1453,13 +1454,14 @@
+ #
+
+ set(EVENT_INSTALL_CMAKE_DIR
+-    "${CMAKE_INSTALL_PREFIX}/lib/cmake/libevent")
++    "lib/cmake/libevent")
+
+ export(PACKAGE libevent)
+
+ function(gen_package_config forinstall)
+     if(${forinstall})
+         set(CONFIG_FOR_INSTALL_TREE 1)
++        set(EVENT__INCLUDE_DIRS "")
+         set(dir "${PROJECT_BINARY_DIR}${CMAKE_FILES_DIRECTORY}")
+     else()
+         set(CONFIG_FOR_INSTALL_TREE 0)
+--- a/cmake/AddEventLibrary.cmake
++++ b/cmake/AddEventLibrary.cmake
+@@ -1,3 +1,5 @@
++# Modified 2026-11-26: Keep dependency metadata portable (BSD-3-Clause licence).
++
+ include(CMakeParseArguments)
+
+ set(LIBEVENT_SHARED_LIBRARIES "")
+@@ -23,10 +25,7 @@
+         set(LIBS "${LIBS} -L${LIB}")
+     endforeach()
+
+-    set(OPENSSL_LIBS "")
+-    foreach(LIB ${OPENSSL_LIBRARIES})
+-        set(OPENSSL_LIBS "${OPENSSL_LIBS} -L${LIB}")
+-    endforeach()
++    set(OPENSSL_LIBS "-lssl -lcrypto")
+
+     configure_file("lib${LIB_NAME}.pc.in" "lib${LIB_NAME}.pc" @ONLY)
+     install(
+--- a/cmake/LibeventConfig.cmake.in
++++ b/cmake/LibeventConfig.cmake.in
+@@ -1,3 +1,5 @@
++# Modified 2026-11-26: Keep dependency metadata portable (BSD-3-Clause licence).
++
+ # - Config file for the Libevent package
+ # It defines the following variables
+ #  LIBEVENT_FOUND            - true if libevent and all required components found on the system
+@@ -165,6 +167,10 @@
+     # Avoid including targets more than one times
+     if(NOT TARGET event_core_${_LIB_TYPE})
+         # Include the project Targets file, this contains definitions for IMPORTED targets.
++        if("openssl" IN_LIST _EVENT_COMPONENTS)
++            include(CMakeFindDependencyMacro)
++            find_dependency(OpenSSL)
++        endif()
+         include(${LIBEVENT_CMAKE_DIR}/LibeventTargets-${_LIB_TYPE}.cmake)
+     endif()
+ else()

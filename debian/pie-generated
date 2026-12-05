@@ -1,0 +1,11 @@
+debian/build/obj/CMakeFiles/Export/56b5b35a8a8960f99895e755e78d0976/LibeventTargets-shared-minsizerel.cmake
+debian/build/obj/CMakeFiles/Export/56b5b35a8a8960f99895e755e78d0976/LibeventTargets-shared.cmake
+debian/build/obj/CMakeFiles/LibeventConfig.cmake
+debian/build/obj/LibeventConfigVersion.cmake
+debian/build/obj/include/evconfig-private.h
+debian/build/obj/include/event2/event-config.h
+debian/build/obj/libevent.pc
+debian/build/obj/libevent_core.pc
+debian/build/obj/libevent_extra.pc
+debian/build/obj/libevent_openssl.pc
+debian/build/obj/libevent_pthreads.pc

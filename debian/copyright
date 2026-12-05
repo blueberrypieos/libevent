@@ -1,0 +1,377 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Libevent
+Upstream-Contact: https://github.com/libevent/libevent/issues
+Source: https://github.com/libevent/libevent
+ tag release-2.1.13-stable (commit 79ddfb460847999b807cba76d04e73891f29c6ee)
+Files-Excluded: *
+Files-Included:
+ CMakeLists.txt
+ LICENSE
+ buffer.c
+ bufferevent-internal.h
+ bufferevent.c
+ bufferevent_filter.c
+ bufferevent_openssl.c
+ bufferevent_pair.c
+ bufferevent_ratelim.c
+ bufferevent_sock.c
+ changelist-internal.h
+ cmake/AddCompilerFlags.cmake
+ cmake/AddEventLibrary.cmake
+ cmake/COPYING-CMAKE-SCRIPTS
+ cmake/CheckConstExists.cmake
+ cmake/CheckFileOffsetBits.cmake
+ cmake/CheckFunctionKeywords.cmake
+ cmake/CheckPrototypeDefinition.cmake
+ cmake/Copyright.txt
+ cmake/LibeventConfig.cmake.in
+ cmake/LibeventConfigVersion.cmake.in
+ cmake/Macros.cmake
+ cmake/Uninstall.cmake.in
+ cmake/VersionViaGit.cmake
+ compat/*
+ defer-internal.h
+ evbuffer-internal.h
+ evconfig-private.h.cmake
+ evdns.3
+ evdns.c
+ event-config.h.cmake
+ event-internal.h
+ event.3
+ event.c
+ event_rpcgen.py
+ event_tagging.c
+ evmap-internal.h
+ evmap.c
+ evrpc-internal.h
+ evrpc.c
+ evsignal-internal.h
+ evthread-internal.h
+ evthread.c
+ evthread_pthread.c
+ evutil.c
+ evutil_rand.c
+ evutil_time.c
+ ht-internal.h
+ http-internal.h
+ http.c
+ include/evdns.h
+ include/event.h
+ include/event2/*
+ include/evhttp.h
+ include/evrpc.h
+ include/evutil.h
+ iocp-internal.h
+ ipv6-internal.h
+ kqueue-internal.h
+ kqueue.c
+ libevent.pc.in
+ libevent_core.pc.in
+ libevent_extra.pc.in
+ libevent_openssl.pc.in
+ libevent_pthreads.pc.in
+ listener.c
+ log-internal.h
+ log.c
+ minheap-internal.h
+ mm-internal.h
+ openssl-compat.h
+ poll.c
+ ratelim-internal.h
+ select.c
+ signal.c
+ strlcpy-internal.h
+ strlcpy.c
+ time-internal.h
+ util-internal.h
+
+Files: buffer.c
+ bufferevent.c
+ http.c
+Copyright: 2002-2007 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: bufferevent-internal.h
+ evthread-internal.h
+ evthread.c
+ include/event2/thread.h
+Copyright: 2008-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: bufferevent_filter.c
+ bufferevent_ratelim.c
+ bufferevent_sock.c
+Copyright: 2002-2006 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: bufferevent_openssl.c
+ bufferevent_pair.c
+ changelist-internal.h
+ defer-internal.h
+ evthread_pthread.c
+ include/event2/bufferevent_ssl.h
+ iocp-internal.h
+ ipv6-internal.h
+ listener.c
+ ratelim-internal.h
+Copyright: 2009-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: cmake/CheckFileOffsetBits.cmake
+Copyright: 2009 Michihiro NAKAJIMA
+License: LicenseRef-BSD-3-Clause-COPYING-CMAKE-SCRIPTS
+
+Files: cmake/Copyright.txt
+Copyright: 2000-2011 Insight Software Consortium
+ 2000-2013 Kitware, Inc.
+License: BSD-3-Clause
+
+Files: compat/sys/queue.h
+Copyright: 1991, 1993 The Regents of the University of California
+License: BSD-3-Clause
+
+Files: evdns.3
+Copyright: 2006 Niels Provos
+License: BSD-3-Clause
+
+Files: evdns.c
+ evrpc-internal.h
+ include/event2/dns.h
+ include/event2/dns_compat.h
+ include/event2/rpc.h
+ include/event2/rpc_compat.h
+ include/event2/rpc_struct.h
+Copyright: 2006-2007 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: event.3
+Copyright: 2000 Artur Grabowski
+License: BSD-3-Clause
+
+Files: event_rpcgen.py
+Copyright: 2005-2007 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: event_tagging.c
+Copyright: 2003-2009 Niels Provos
+ 2009-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: evmap-internal.h
+ evmap.c
+ evutil.c
+ evutil_rand.c
+ include/event2/buffer.h
+ include/event2/buffer_compat.h
+ include/event2/util.h
+ include/event2/visibility.h
+ include/evutil.h
+ mm-internal.h
+ util-internal.h
+Copyright: 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: evutil_time.c
+Copyright: 2007-2012 Niels Provos and Nick Mathewson
+ 2010 BitTorrent, Inc.
+License: BSD-3-Clause and MIT
+
+Files: ht-internal.h
+Copyright: 2002 Christopher Clark
+ 2005-2012 Nick Mathewson
+ 2009-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: http-internal.h
+Copyright: 2001-2007 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: kqueue-internal.h
+Copyright: 2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: log.c
+Copyright: 1993 The Regents of the University of California
+ 2000 Dug Song
+ 2005-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: minheap-internal.h
+Copyright: 2006 Maxim Yegorushkin
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+Files: strlcpy.c
+Copyright: 1998 Todd C. Miller
+License: BSD-3-Clause
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: debian/patches/portable-metadata.patch
+Copyright: 2000-2007 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+ 2026 The Blueberry Pie OS Authors
+License: BSD-3-Clause
+
+Files: CMakeLists.txt
+ LICENSE
+ cmake/AddCompilerFlags.cmake
+ cmake/AddEventLibrary.cmake
+ cmake/COPYING-CMAKE-SCRIPTS
+ cmake/CheckConstExists.cmake
+ cmake/CheckFunctionKeywords.cmake
+ cmake/CheckPrototypeDefinition.cmake
+ cmake/LibeventConfig.cmake.in
+ cmake/LibeventConfigVersion.cmake.in
+ cmake/Macros.cmake
+ cmake/Uninstall.cmake.in
+ cmake/VersionViaGit.cmake
+ debian/build/obj/CMakeFiles/Export/56b5b35a8a8960f99895e755e78d0976/LibeventTargets-shared-minsizerel.cmake
+ debian/build/obj/CMakeFiles/Export/56b5b35a8a8960f99895e755e78d0976/LibeventTargets-shared.cmake
+ debian/build/obj/CMakeFiles/LibeventConfig.cmake
+ debian/build/obj/LibeventConfigVersion.cmake
+ debian/build/obj/include/evconfig-private.h
+ debian/build/obj/include/event2/event-config.h
+ debian/build/obj/libevent.pc
+ debian/build/obj/libevent_core.pc
+ debian/build/obj/libevent_extra.pc
+ debian/build/obj/libevent_openssl.pc
+ debian/build/obj/libevent_pthreads.pc
+ evbuffer-internal.h
+ evconfig-private.h.cmake
+ event-config.h.cmake
+ event-internal.h
+ event.c
+ evrpc.c
+ evsignal-internal.h
+ include/evdns.h
+ include/event.h
+ include/event2/bufferevent.h
+ include/event2/bufferevent_compat.h
+ include/event2/bufferevent_struct.h
+ include/event2/dns_struct.h
+ include/event2/event.h
+ include/event2/event_compat.h
+ include/event2/event_struct.h
+ include/event2/http.h
+ include/event2/http_compat.h
+ include/event2/http_struct.h
+ include/event2/keyvalq_struct.h
+ include/event2/listener.h
+ include/event2/tag.h
+ include/event2/tag_compat.h
+ include/evhttp.h
+ include/evrpc.h
+ kqueue.c
+ libevent.pc.in
+ libevent_core.pc.in
+ libevent_extra.pc.in
+ libevent_openssl.pc.in
+ libevent_pthreads.pc.in
+ log-internal.h
+ openssl-compat.h
+ poll.c
+ select.c
+ signal.c
+ strlcpy-internal.h
+ time-internal.h
+Copyright: 2000-2007 Niels Provos
+ 2007-2012 Niels Provos and Nick Mathewson
+License: BSD-3-Clause
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: LicenseRef-BSD-3-Clause-COPYING-CMAKE-SCRIPTS
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ THE SOFTWARE.

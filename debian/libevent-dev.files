@@ -1,0 +1,9 @@
+usr/include/*
+usr/lib/libevent.dylib
+usr/lib/libevent_core.dylib
+usr/lib/libevent_extra.dylib
+usr/lib/libevent_pthreads.dylib
+usr/lib/libevent_openssl.dylib
+usr/lib/pkgconfig/*
+usr/lib/cmake/*
+usr/share/man/*

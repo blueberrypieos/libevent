@@ -1,0 +1,26 @@
+Source: libevent
+Section: community/libs
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.0), pietoolchain-sdk (>= 0.3.1),
+ cmake:native, ninja-build:native, pkgconf:native
+Standards-Version: 4.7.4
+Homepage: https://libevent.org/
+Vcs-Git: https://github.com/blueberrypieos/libevent.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/libevent
+Rules-Requires-Root: no
+
+Package: libevent
+Architecture: darwin-arm64
+Depends: libsystem (>= 1356-3), openssl (>= 3.5.9+ds1-2)
+Description: Asynchronous event notification library
+ Event loops, buffered I/O, DNS, HTTP and RPC, with kqueue, pthreads
+ and OpenSSL support.
+
+Package: libevent-dev
+Section: community/libdevel
+Architecture: darwin-arm64
+Depends: libevent (= ${binary:Version}), openssl-dev (>= 3.5.9+ds1-2)
+Description: Asynchronous event notification library: development files
+ Headers, library links, pkg-config files and CMake package configuration
+ for building programs using libevent.
